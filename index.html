@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>🚀 Metawinners Slot Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚀 Metawinners Slot 🚀</h1>
+  <div id="credits">Credits: <span id="creditValue">100</span></div>
+
+  <div class="reels">
+    <div class="reel" id="r0">🍒</div>
+    <div class="reel" id="r1">💎</div>
+    <div class="reel" id="r2">7️⃣</div>
+  </div>
+
+  <div id="controls">
+    <button id="spin">SPIN</button>
+    <button id="addCredit">+10 Credits</button>
+    <button id="mute">🔊 Sound</button>
+  </div>
+
+  <div id="result"></div>
+
+  <div id="uploads">
+    <input type="file" id="nftUpload" accept="image/*" multiple>
+    <p>Upload your MetaWinners NFT images to appear on the reels</p>
+    <div id="nftPreview"></div>
+  </div>
+
+  <div id="leaderboard">
+    <h2>🏆 Leaderboard</h2>
+    <ul id="lbList"></ul>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+
+  <div id="footer">
+    Had fun? 💫 Come and play on <a href="https://metawin.com" target="_blank">MetaWin</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
